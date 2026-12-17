@@ -1,0 +1,18 @@
+# Secrets : ne JAMAIS publier
+.env
+.env.*
+
+# Environnement Python local et caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Éditeur / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+deploy_sagemaker.py

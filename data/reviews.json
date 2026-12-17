@@ -1,0 +1,144 @@
+{
+  "reviews": [
+    {
+      "id": 1,
+      "date": "2026-11-01",
+      "text": "Un séjour de rêve, le coucher de soleil depuis la terrasse est inoubliable."
+    },
+    {
+      "id": 2,
+      "date": "2026-11-02",
+      "text": "Très bon séjour en famille, les enfants ont adoré la piscine."
+    },
+    {
+      "id": 3,
+      "date": "2026-11-03",
+      "text": "Service lent au restaurant et erreurs dans la facture."
+    },
+    {
+      "id": 4,
+      "date": "2026-11-04",
+      "text": "Emplacement idéal, chambre lumineuse et bien équipée. Je recommande."
+    },
+    {
+      "id": 5,
+      "date": "2026-11-05",
+      "text": "Hôtel magnifique, literie confortable et service impeccable."
+    },
+    {
+      "id": 6,
+      "date": "2026-11-06",
+      "text": "Emplacement idéal près de la plage, personnel souriant."
+    },
+    {
+      "id": 7,
+      "date": "2026-11-07",
+      "text": "Chambre bruyante, impossible de dormir à cause de la musique jusqu'à minuit."
+    },
+    {
+      "id": 8,
+      "date": "2026-11-08",
+      "text": "Beaucoup trop cher pour ce que c'est, je suis déçu."
+    },
+    {
+      "id": 9,
+      "date": "2026-11-09",
+      "text": "Service trop lent au petit-déjeuner et chambre mal insonorisée."
+    },
+    {
+      "id": 10,
+      "date": "2026-11-10",
+      "text": "Belle piscine et chambre confortable, un séjour agréable."
+    },
+    {
+      "id": 11,
+      "date": "2026-11-11",
+      "text": "Chambre Deluxe superbe, vue mer exceptionnelle."
+    },
+    {
+      "id": 12,
+      "date": "2026-11-12",
+      "text": "Chambre trop petite et vieillissante pour le prix, séjour décevant."
+    },
+    {
+      "id": 13,
+      "date": "2026-11-13",
+      "text": "Petit-déjeuner décevant, peu de choix et plats froids."
+    },
+    {
+      "id": 14,
+      "date": "2026-11-14",
+      "text": "Chambre vétuste, la moquette était tachée et l'odeur désagréable."
+    },
+    {
+      "id": 15,
+      "date": "2026-11-15",
+      "text": "Séjour parfait, le personnel est adorable et la vue sur la mer est magnifique."
+    },
+    {
+      "id": 16,
+      "date": "2026-11-16",
+      "text": "Le personnel a été très serviable et réactif, merci pour ce beau séjour."
+    },
+    {
+      "id": 17,
+      "date": "2026-11-17",
+      "text": "Le climatiseur était en panne et personne n'est venu le réparer."
+    },
+    {
+      "id": 18,
+      "date": "2026-11-18",
+      "text": "Séjour gâché par le bruit des travaux toute la journée."
+    },
+    {
+      "id": 19,
+      "date": "2026-11-19",
+      "text": "Salle de bain sale à notre arrivée, très mauvaise première impression."
+    },
+    {
+      "id": 20,
+      "date": "2026-11-20",
+      "text": "Super week-end à Agadir, l'hôtel est propre et très agréable."
+    },
+    {
+      "id": 21,
+      "date": "2026-11-21",
+      "text": "Accueil chaleureux, tout le monde était aux petits soins pour nous."
+    },
+    {
+      "id": 22,
+      "date": "2026-11-22",
+      "text": "Attente interminable à la réception, personnel peu aimable."
+    },
+    {
+      "id": 23,
+      "date": "2026-11-23",
+      "text": "Excellent rapport qualité-prix, la piscine est superbe."
+    },
+    {
+      "id": 24,
+      "date": "2026-11-24",
+      "text": "Chambre très propre et spacieuse, petit-déjeuner délicieux. Nous reviendrons !"
+    },
+    {
+      "id": 25,
+      "date": "2026-11-25",
+      "text": "Le wifi ne fonctionnait pas dans la chambre, très frustrant."
+    },
+    {
+      "id": 26,
+      "date": "2026-11-26",
+      "text": "Le check-in a été rapide et le personnel très aimable."
+    },
+    {
+      "id": 27,
+      "date": "2026-11-27",
+      "text": "La suite premium est incroyable, terrasse face à l'océan. Un vrai coup de cœur."
+    },
+    {
+      "id": 28,
+      "date": "2026-11-28",
+      "text": "Repas excellents et équipe souriante, nous sommes ravis."
+    }
+  ]
+}

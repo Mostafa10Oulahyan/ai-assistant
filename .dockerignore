@@ -1,0 +1,19 @@
+# Secrets : ne jamais embarquer dans l'image
+.env
+.env.*
+
+# Environnement local et caches
+venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+
+# Non nécessaire à l'exécution
+notebook.ipynb
+Dockerfile
+.dockerignore
+
+# Documentation (non nécessaire à l'exécution)
+docs/
+README.md

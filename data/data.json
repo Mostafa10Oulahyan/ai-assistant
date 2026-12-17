@@ -1,0 +1,164 @@
+
+{
+  "hotel": {
+    "name": "Ocean View Resort",
+    "city": "Agadir",
+    "country": "Maroc"
+  },
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Chambre Standard",
+      "room_type": "Double",
+      "price_per_night_dh": 850,
+      "available_rooms": 6,
+      "max_guests": 2,
+      "bed_type": "Lit double",
+      "view": "Vue sur jardin",
+      "area_m2": 25,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Salle de bain privée",
+        "Balcon"
+      ],
+      "board_options": [
+        "Chambre seule",
+        "Petit-déjeuner"
+      ],
+      "description": "Chambre confortable avec balcon, adaptée à deux personnes."
+    },
+    {
+      "id": 2,
+      "name": "Chambre Supérieure",
+      "room_type": "Double",
+      "price_per_night_dh": 1050,
+      "available_rooms": 4,
+      "max_guests": 2,
+      "bed_type": "Lit Queen Size",
+      "view": "Vue sur piscine",
+      "area_m2": 30,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Salle de bain privée",
+        "Balcon",
+        "Coffre-fort"
+      ],
+      "board_options": [
+        "Chambre seule",
+        "Petit-déjeuner",
+        "Demi-pension"
+      ],
+      "description": "Chambre spacieuse avec vue sur la piscine et équipements supplémentaires."
+    },
+    {
+      "id": 3,
+      "name": "Chambre Deluxe Vue Mer",
+      "room_type": "Double",
+      "price_per_night_dh": 1200,
+      "available_rooms": 3,
+      "max_guests": 2,
+      "bed_type": "Lit King Size",
+      "view": "Vue panoramique sur mer",
+      "area_m2": 35,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Salle de bain privée",
+        "Balcon",
+        "Coffre-fort",
+        "Machine à café"
+      ],
+      "board_options": [
+        "Chambre seule",
+        "Petit-déjeuner",
+        "Demi-pension"
+      ],
+      "description": "Chambre haut de gamme avec vue panoramique sur l'océan Atlantique."
+    },
+    {
+      "id": 4,
+      "name": "Suite Junior",
+      "room_type": "Suite",
+      "price_per_night_dh": 1650,
+      "available_rooms": 2,
+      "max_guests": 3,
+      "bed_type": "Lit King Size et canapé-lit",
+      "view": "Vue sur piscine et jardin",
+      "area_m2": 45,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Salon séparé",
+        "Salle de bain privée",
+        "Balcon",
+        "Baignoire"
+      ],
+      "board_options": [
+        "Chambre seule",
+        "Petit-déjeuner",
+        "Demi-pension",
+        "Pension complète"
+      ],
+      "description": "Suite avec espace salon séparé, adaptée aux couples ou aux petites familles."
+    },
+    {
+      "id": 5,
+      "name": "Chambre Familiale",
+      "room_type": "Familiale",
+      "price_per_night_dh": 1900,
+      "available_rooms": 2,
+      "max_guests": 5,
+      "bed_type": "Lit double et trois lits simples",
+      "view": "Vue sur jardin",
+      "area_m2": 55,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Deux salles de bain",
+        "Balcon",
+        "Espace salon"
+      ],
+      "board_options": [
+        "Petit-déjeuner",
+        "Demi-pension",
+        "Pension complète"
+      ],
+      "description": "Grande chambre familiale pouvant accueillir jusqu'à cinq personnes."
+    },
+    {
+      "id": 6,
+      "name": "Suite Premium Vue Mer",
+      "room_type": "Suite",
+      "price_per_night_dh": 2400,
+      "available_rooms": 1,
+      "max_guests": 4,
+      "bed_type": "Lit King Size et deux lits simples",
+      "view": "Vue directe sur mer",
+      "area_m2": 70,
+      "amenities": [
+        "Climatisation",
+        "Wi-Fi gratuit",
+        "Télévision",
+        "Salon séparé",
+        "Deux salles de bain",
+        "Grande terrasse",
+        "Baignoire",
+        "Machine à café",
+        "Coffre-fort"
+      ],
+      "board_options": [
+        "Petit-déjeuner",
+        "Demi-pension",
+        "Pension complète"
+      ],
+      "description": "Suite premium avec grande terrasse et vue directe sur l'océan."
+    }
+  ]
+}
